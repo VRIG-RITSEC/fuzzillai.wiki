@@ -1,0 +1,13 @@
+- Advanced logging
+- Design campaign cycle (CI/CD)
+- Database (seeds)
+- AI Agent Initialization
+- Feedback vector (Compiler heuristics)
+- Macro Op/Mut.
+- WASM Support
+- New Code Gen
+- Agentive Framework for Runtime Analysis
+- CAMPAIGN CUTOFF
+- Full campaign begins
+- Work on TODOs in Fuzziili codebase
+- LibAFL-style bitmap optimization
