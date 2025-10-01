@@ -10,6 +10,7 @@
 | WASM Support                      | 10/?       |
 | New codegen                       | 10/?       |
 | Agentic framework for rt analysis | 10/?       |
+| Differential anly. on vm states   | 10/?       |
 | **Campaign Cutoff**               | 11/1       |
 | Full campaign begins              | 11/2       |
 | Work on TODOs in Fuzzili codebase | 11/?       |
