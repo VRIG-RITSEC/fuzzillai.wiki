@@ -5,6 +5,7 @@ Difficulty Score: 1-5
 | Task                              | Date       | Points  |
 | --------------------------------- | ---------- | ------- |
 | [Database](database)                   | 10/?       | 2 |
+| [Distributed Fuzzilli](distributed-fuzzilli)                   | 10/?       | 3 |
 | [Advanced Logging](advanced-logging)                  | 10/?       | 2 |
 | Design [campaign cycle](campaign-cycle) (CI/CD)     | 10/?       | 2 |
 | AI [Agent Initialization](agent-initialization)           | 10/?       | 5 |
