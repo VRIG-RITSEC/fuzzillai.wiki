@@ -16,6 +16,8 @@ There's already some (if not all) of this implemented in the main repository, an
 
 This will be co-located with our databases to potentially run mini-campaigns with advanced logging to examine the behavior of changes.
 
+I'm not sure currently who is owning/hosting/paying for this infrastructure, but we'll figure it out soon (is stack up??).
+
 We'll be needing this CD stuff setup so we can ensure that our actual final campaign will go smoothly. 
 
 ## Unit Tests/Linting
