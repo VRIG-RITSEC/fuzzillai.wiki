@@ -12,13 +12,13 @@ None so far.
 
 # Prior/External Work
 
+## [(Built-in) Fuzzili Wasm](https://github.com/googleprojectzero/fuzzilli/issues/481#issuecomment-2634336375)
+
+They just (Febuary) merged some preliminary WASM support, but there's still some missing stuff 
+
 ## [Fuzzilli4Wasm](https://github.com/P1umer/fuzzilli4wasm)
 
 3 years old, unsure of how far they got in it, but apparently it can run.
-
-## [Fuzzili Wasm](https://github.com/googleprojectzero/fuzzilli/issues/481#issuecomment-2634336375)
-
-They just (Febuary) merged some preliminary WASM support, but there's still some missing stuff 
 
 (e.g. https://github.com/googleprojectzero/fuzzilli/issues/525)
 
