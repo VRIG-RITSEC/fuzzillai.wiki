@@ -5,9 +5,9 @@ Difficulty Score: 1-5
 | Task                              | Date       | Points  |
 | --------------------------------- | ---------- | ------- |
 | [Database](database)                   | 10/3       | 2 |
-| [Static Seeds](seeds)                  | 10/4       | 1 |
 | [Advanced Logging](advanced-logging)                  | 10/3       | 2 |
 | Design [campaign cycle](campaign-cycle) (CI/CD)     | 10/3       | 2 |
+| [Static Seeds](seeds)                  | 10/4       | 1 |
 | [Distributed Fuzzilli](distributed-fuzzilli)                   | 10/5       | 3 |
 | [Feedback vector heuristics](feedback-vector-heuristics)        | 10/8 | 3  |
 | AI [Agent Initialization](agent-initialization)           | 10/10       | 5 |
