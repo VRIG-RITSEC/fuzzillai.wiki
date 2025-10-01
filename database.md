@@ -1,1 +1,4 @@
-Oleg said he knew something about this?
+Redis/valkey database
+
+Setup a dockerized instance of redis on the server
+
