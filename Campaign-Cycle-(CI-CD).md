@@ -18,6 +18,10 @@ This will be co-located with our databases to potentially run mini-campaigns wit
 
 We'll be needing this CD stuff setup so we can ensure that our actual final campaign will go smoothly. 
 
+## Unit Tests/Linting
+
+Having unit tests would be great to ensure the proper functioning of our system.
+
 # Progress
 
 GitHub Action stuff is already mostly in the repository.
