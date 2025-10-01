@@ -12,9 +12,9 @@ Difficulty Score: 1-5
 | [Feedback vector heuristics](feedback-vector-heuristics)        | 10/8 | 3  |
 | AI [Agent Initialization](agent-initialization)           | 10/10       | 5 |
 | [Macro Op](macro-op)/Mut.                     | 10/12       |  3 |
+| [Differential anly. on vm states](differential-analysis-on-VM-states)   | 10/15       | 5 |
 | [New codegen](new-codegen)                       | 10/19       |  3  |
 | [WASM Support](wasm-support)                      | 10/26       | 5  |
-| [Differential anly. on vm states](differential-analysis-on-VM-states)   | 10/15       | 5 |
 | [Agentic framework for rt analysis](agentic-runtime-analysis) | 10/29       | 5 |
 | **Engineering Cutoff**            | 11/1       | |
 | [Full campaign begins](full-campaign-begins)              | 11/2       | |
